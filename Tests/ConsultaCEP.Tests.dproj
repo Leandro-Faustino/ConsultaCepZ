@@ -1,0 +1,100 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{83B9899C-BDC7-41AB-9191-A6095E314650}</ProjectGuid>
+        <ProjectVersion>20.1</ProjectVersion>
+        <MainSource>ConsultaCEP.Tests.dpr</MainSource>
+        <Base>True</Base>
+        <Config Condition="'$(Config)'==''">Base</Config>
+        <Platform Condition="'$(Platform)'==''">Win32</Platform>
+        <TargetedPlatforms>1</TargetedPlatforms>
+        <AppType>Console</AppType>
+        <ProjectName Condition="'$(ProjectName)'==''">ConsultaCEP.Tests</ProjectName>
+        <FrameworkType>None</FrameworkType>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Config)'=='Base' or '$(Base)'!=''">
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Config)'=='Debug' or '$(Cfg_1)'!=''">
+        <Cfg_1>true</Cfg_1>
+        <CfgParent>Base</CfgParent>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="('$(Platform)'=='Win32' and '$(Cfg_1)'=='true') or '$(Cfg_1_Win32)'!=''">
+        <Cfg_1_Win32>true</Cfg_1_Win32>
+        <CfgParent>Cfg_1</CfgParent>
+        <Cfg_1>true</Cfg_1>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Config)'=='Release' or '$(Cfg_2)'!=''">
+        <Cfg_2>true</Cfg_2>
+        <CfgParent>Base</CfgParent>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="('$(Platform)'=='Win32' and '$(Cfg_2)'=='true') or '$(Cfg_2_Win32)'!=''">
+        <Cfg_2_Win32>true</Cfg_2_Win32>
+        <CfgParent>Cfg_2</CfgParent>
+        <Cfg_2>true</Cfg_2>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Base)'!=''">
+        <SanitizedProjectName>ConsultaCEP_Tests</SanitizedProjectName>
+        <Icon_MainIcon>$(BDS)\bin\delphi_PROJECTICON.ico</Icon_MainIcon>
+        <DCC_DcuOutput>..\Win32\Debug</DCC_DcuOutput>
+        <DCC_ExeOutput>..\Win32\Debug</DCC_ExeOutput>
+        <DCC_Namespace>System;Winapi;Xml;Data;Datasnap;Web;Soap;Vcl;FireDAC;REST;$(DCC_Namespace)</DCC_Namespace>
+        <DCC_UnitSearchPath>.;C:\Users\Leand\OneDrive\Documentos\Embarcadero\Studio\Projects\delphi\ConsultaCepZ\Source\Bootstrap;C:\Users\Leand\OneDrive\Documentos\Embarcadero\Studio\Projects\delphi\ConsultaCepZ\Source\Domain;C:\Users\Leand\OneDrive\Documentos\Embarcadero\Studio\Projects\delphi\ConsultaCepZ\Source\Service;C:\Users\Leand\OneDrive\Documentos\Embarcadero\Studio\Projects\delphi\ConsultaCepZ\Source\Integration;C:\Users\Leand\OneDrive\Documentos\Embarcadero\Studio\Projects\delphi\ConsultaCepZ\Source\Persistence;C:\Componentes\DUnitX\Source;C:\Componentes\Delphi-Mocks\Source;$(DCC_UnitSearchPath)</DCC_UnitSearchPath>
+    </PropertyGroup>
+    <PropertyGroup Condition="('$(Platform)'=='Win32' and '$(Base)'=='true') or '$(Base_Win32)'!=''">
+        <Base_Win32>true</Base_Win32>
+        <CfgParent>Base</CfgParent>
+        <Base>true</Base>
+        <DCC_UnitSearchPath>.;C:\Users\Leand\OneDrive\Documentos\Embarcadero\Studio\Projects\delphi\ConsultaCepZ\Source\Bootstrap;C:\Users\Leand\OneDrive\Documentos\Embarcadero\Studio\Projects\delphi\ConsultaCepZ\Source\Domain;C:\Users\Leand\OneDrive\Documentos\Embarcadero\Studio\Projects\delphi\ConsultaCepZ\Source\Service;C:\Users\Leand\OneDrive\Documentos\Embarcadero\Studio\Projects\delphi\ConsultaCepZ\Source\Integration;C:\Users\Leand\OneDrive\Documentos\Embarcadero\Studio\Projects\delphi\ConsultaCepZ\Source\Persistence;C:\Componentes\DUnitX\Source;C:\Componentes\Delphi-Mocks\Source;$(DCC_UnitSearchPath)</DCC_UnitSearchPath>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_1_Win32)'!=''">
+        <DCC_UnitSearchPath>.;C:\Users\Leand\OneDrive\Documentos\Embarcadero\Studio\Projects\delphi\ConsultaCepZ\Source\Bootstrap;C:\Users\Leand\OneDrive\Documentos\Embarcadero\Studio\Projects\delphi\ConsultaCepZ\Source\Domain;C:\Users\Leand\OneDrive\Documentos\Embarcadero\Studio\Projects\delphi\ConsultaCepZ\Source\Service;C:\Users\Leand\OneDrive\Documentos\Embarcadero\Studio\Projects\delphi\ConsultaCepZ\Source\Integration;C:\Users\Leand\OneDrive\Documentos\Embarcadero\Studio\Projects\delphi\ConsultaCepZ\Source\Persistence;C:\Componentes\DUnitX\Source;C:\Componentes\Delphi-Mocks\Source;$(DCC_UnitSearchPath)</DCC_UnitSearchPath>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_2_Win32)'!=''">
+        <DCC_UnitSearchPath>.;C:\Users\Leand\OneDrive\Documentos\Embarcadero\Studio\Projects\delphi\ConsultaCepZ\Source\Bootstrap;C:\Users\Leand\OneDrive\Documentos\Embarcadero\Studio\Projects\delphi\ConsultaCepZ\Source\Domain;C:\Users\Leand\OneDrive\Documentos\Embarcadero\Studio\Projects\delphi\ConsultaCepZ\Source\Service;C:\Users\Leand\OneDrive\Documentos\Embarcadero\Studio\Projects\delphi\ConsultaCepZ\Source\Integration;C:\Users\Leand\OneDrive\Documentos\Embarcadero\Studio\Projects\delphi\ConsultaCepZ\Source\Persistence;C:\Componentes\DUnitX\Source;C:\Componentes\Delphi-Mocks\Source;$(DCC_UnitSearchPath)</DCC_UnitSearchPath>
+    </PropertyGroup>
+    <ItemGroup>
+        <DelphiCompile Include="$(MainSource)">
+            <MainSource>MainSource</MainSource>
+        </DelphiCompile>
+        <DCCReference Include="ConsultaCEP.Tests.Service.pas"/>
+        <DCCReference Include="ConsultaCEP.Tests.Gateway.pas"/>
+        <DCCReference Include="ConsultaCEP.Tests.Repository.pas"/>
+        <DCCReference Include="..\Source\Domain\ConsultaCEP.DTO.pas"/>
+        <DCCReference Include="..\Source\Domain\ConsultaCEP.Interfaces.pas"/>
+        <DCCReference Include="..\Source\Service\ConsultaCEP.Service.pas"/>
+        <DCCReference Include="..\Source\Integration\ConsultaCEP.Gateway.ViaCEP.pas"/>
+        <DCCReference Include="..\Source\Integration\ConsultaCEP.Gateway.BrasilAPI.pas"/>
+        <DCCReference Include="..\Source\Persistence\ConsultaCEP.Repository.FireDAC.pas"/>
+        <BuildConfiguration Include="Base">
+            <Key>Base</Key>
+        </BuildConfiguration>
+        <BuildConfiguration Include="Debug">
+            <Key>Cfg_1</Key>
+            <CfgParent>Base</CfgParent>
+        </BuildConfiguration>
+        <BuildConfiguration Include="Release">
+            <Key>Cfg_2</Key>
+            <CfgParent>Base</CfgParent>
+        </BuildConfiguration>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Delphi.Personality.12</Borland.Personality>
+        <BorlandProject>
+            <Delphi.Personality>
+                <Source>
+                    <Source Name="MainSource">ConsultaCEP.Tests.dpr</Source>
+                </Source>
+            </Delphi.Personality>
+            <Platforms>
+                <Platform value="Win32">True</Platform>
+            </Platforms>
+        </BorlandProject>
+        <ProjectFileVersion>12</ProjectFileVersion>
+    </ProjectExtensions>
+    <Import Project="$(BDS)\Bin\CodeGear.Delphi.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Delphi.Targets')"/>
+    <Import Project="$(APPDATA)\Embarcadero\$(BDSAPPDATABASEDIR)\$(PRODUCTVERSION)\UserTools.proj" Condition="Exists('$(APPDATA)\Embarcadero\$(BDSAPPDATABASEDIR)\$(PRODUCTVERSION)\UserTools.proj')"/>
+</Project>
